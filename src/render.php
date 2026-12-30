@@ -7,6 +7,10 @@
  * @package NExT
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $taxonomy   = isset( $attributes['taxonomy'] ) && taxonomy_exists( $attributes['taxonomy'] )
 	? sanitize_key( $attributes['taxonomy'] )
 	: 'category';
