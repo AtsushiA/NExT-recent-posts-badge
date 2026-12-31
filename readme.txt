@@ -4,7 +4,7 @@
 Contributors:      NExT-Season
 Tags:              block, badge, posts, taxonomy, recent
 Tested up to:      6.8
-Stable tag:        0.1.0
+Stable tag:        0.1.1
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -56,6 +56,10 @@ You specify the number of days in the block settings. The block will check for p
 3. Block in the editor with inspector controls
 
 == Changelog ==
+
+= 0.1.1 =
+* Security: Prevent direct access to render.php (ABSPATH check)
+* CI: Restrict GITHUB_TOKEN permissions to contents: read
 
 = 0.1.0 =
 * Initial release

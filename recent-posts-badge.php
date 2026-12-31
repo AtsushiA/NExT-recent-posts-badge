@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       NExT Recent Posts Badge
  * Description:       Displays a customizable badge when there are recent posts from a specified taxonomy
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.1
  * Requires PHP:      7.4
  * Author:            NExT-Season

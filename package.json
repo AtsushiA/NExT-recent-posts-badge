@@ -1,6 +1,6 @@
 {
 	"name": "next-recent-posts-badge",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Display a badge when there are recent posts from a specified taxonomy",
 	"author": "NExT-Season",
 	"license": "GPL-2.0-or-later",
