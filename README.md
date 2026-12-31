@@ -105,6 +105,9 @@ NExT-Season
 
 ## Changelog
 
+### 0.1.2
+- CI: WordPress 最新版を API で取得してテストするよう変更
+
 ### 0.1.1
 - セキュリティ: render.php に ABSPATH チェックを追加（直接アクセス防止）
 - CI: GITHUB_TOKEN の権限を contents: read に制限
